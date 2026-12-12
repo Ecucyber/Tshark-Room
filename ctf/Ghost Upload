@@ -1,0 +1,26 @@
+# 👻 Ghost Upload
+
+**Categoría:** Network Forensics · **Nivel:** Medio-Alto · **Herramienta:** tshark
+
+## Escenario
+
+Un equipo de TI detecta comportamiento extraño en una estación de trabajo corporativa. Nadie vio nada, pero la red guardó todo.
+
+Investiga en solitario la captura de tráfico, reconstruye lo ocurrido y descubre qué salió de la empresa.
+
+## Reto
+
+- 📦 Archivo: `capture.zip`
+- 🔑 Contraseña del ZIP: `Ecucyb3r3d`
+
+## Reglas
+
+- Resuelve usando **tshark** (Wireshark solo para apoyo visual).
+- No se permiten pistas ni writeups públicos.
+- Formato de flag: `HC{...}`
+
+> *Un pcap. Siete preguntas. Un ladrón.*
+
+## Créditos
+
+Tráfico original: [malware-traffic-analysis.net](https://www.malware-traffic-analysis.net/)
